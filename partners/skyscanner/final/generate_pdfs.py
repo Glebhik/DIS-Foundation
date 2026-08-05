@@ -13,9 +13,10 @@ BASE = "/Users/user1/Desktop/DIS-Foundation/partners/skyscanner"
 OUT  = "/Users/user1/Desktop/DIS-Foundation/partners/skyscanner/final"
 
 DOCS = [
-    ("COVER_LETTER.md",       "01_Cover_Letter.pdf"),
-    ("EXECUTIVE_ONE_PAGER.md","02_Executive_One_Pager.pdf"),
-    ("TECHNICAL_OVERVIEW.md", "04_Technical_Overview.pdf"),
+    ("../common/COMPANY_PROFILE.md", "00_Company_Profile.pdf"),
+    ("COVER_LETTER.md", "01_Cover_Letter.pdf"),
+    ("../common/EXECUTIVE_ONE_PAGER.md", "02_Executive_One_Pager.pdf"),
+    ("../common/TECHNICAL_OVERVIEW.md", "04_Technical_Overview.pdf"),
 ]
 
 # ─── CSS TEMPLATE ────────────────────────────────────────────────────────────
